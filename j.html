@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+        .container{
+    display: flex;
+}
+.left{
+    display: inline-block;
+    height: 1800px;
+    width: 350px;
+    border: 1px solid transparent;
+    border: border-box;
+     display: flex; 
+     flex-direction: column;
+     align-items: center;
+    background-color: gainsboro;
+
+}
+.profile{
+    height: 460px;
+    width: 250px;
+    margin-top: 30px;
+    border: 3px solid darkcyan;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius:200px ;
+    border-top-left-radius:200px ;
+    border-top-right-radius: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     background-color: #1B3C53;
+
+    
+}
+.pic{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 50%;
+    margin-top: 10px;
+    background-image: url("https://i.pinimg.com/474x/b8/12/60/b81260d012ad27a5b3fe998bd223e183.jpg");
+    background-size: cover;
+}
+.add-icon{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 15px;
+    gap: 8px;
+    color: gainsboro;
+
+}
+.left-content{
+    height: 470px;
+    width : 260px;
+    margin-left: 20px;
+    border-left: 2px solid darkcyan;
+    display: flex;
+    justify-content: space between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.edu{
+     height: 40px;
+     width: 200px;
+     color: white;
+    
+      border-top-right-radius: 40px;
+       border-bottom-right-radius: 40px;
+     background-color: #456882;
+     font-size: 2rem;
+}
+.edu-text{
+     font-size: 1rem;
+     color: black;
+}
+
+.right{
+    width: 900px;
+    height: 1000px;
+    border: 2px solid transparent;
+     border: border-box;
+
+}
+.name{
+    height: 150px;
+    width : 900px;
+    color: white;
+    background-color: #273F4F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    text-shadow: 3px 3px 2px goldenrod;
+    dominant-baseline: text-top white;
+}
+.right-content {
+    height: auto;
+    width: 900px;
+    border-left: 2px solid #273F4F;
+    margin-top: 10px;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.about, .exp ,.Top-Pro{
+    height: 40px;
+    width: 200px;
+    color: white;
+    background-color: #273F4F;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    font-size: 2rem;
+    line-height: 40px;
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.ab-con {
+    color: #1B3C53;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.ab-con ul {
+    margin-left: 20px;
+}
+.ab-con h2 {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #273F4F;
+}
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="left">
+        <div class="profile">
+            <div class="pic">
+
+            </div>
+
+         <div class="add-icon">
+             <i class="fa-solid fa-envelope"></i>
+             <p>samreensher15@gmail.com</p>
+         </div>
+         <div class="add-icon">
+             <i class="fa-solid fa-phone-volume"></i>
+             <p>03254740101</p>
+         </div>
+         <div class="add-icon">
+             <i class="fa-solid fa-location-dot"></i>
+             <p>behind general hospital Lahore</p>
+         </div>
+        </div>
+        <div class="left-content">
+            <div class="edu">
+                EDUCATION
+                <div class="edu-text">
+                    <h4>Masters in software enjeenering</h4>
+                    <p>University of the punjab 2028-2030 main campus lAHORE</p>
+
+                </div>
+            </div>
+            <div class="edu">
+                SKILLS
+                <div class="edu-text">
+                    <ul>
+                       <li>Ms office</li>
+                       <li>communication</li>
+                       <li>Python</li>
+                       <li>HTML/CSS</li>
+                       <li>Java script</li>
+                       <li>Technical skills</li>
+
+                   </ul>
+
+                </div>
+            </div>
+            <div class="edu">
+                LANGUAGES
+                <div class="edu-text">
+                   <ul>
+                       <li>Urdu</li>
+                       <li>ENGLISH(prefered)</li>
+                       <li>Punjabi</li>
+                       
+
+                   </ul>
+                </div>
+            </div>
+
+        </div>
+    
+    
+    </div>
+    <div class="right">
+        <div class="name">
+            <h1>SAMREEN INAYAT</h1>
+       </div>
+     <div class="right-content">
+    <!-- About Me Section -->
+    <div class="section">
+        <div class="about">About Me</div>
+        <div class="ab-con">
+            <p>
+                I'm a passionate and detail-oriented web developer with a strong foundation in both front-end and back-end technologies. 
+                I specialize in creating dynamic, responsive, and user-friendly websites and web applications that not only look great 
+                but also perform seamlessly. With a deep understanding of HTML, CSS, JavaScript, and modern frameworks like React and Node.js, 
+                I enjoy transforming complex problems into simple, elegant solutions. When I’m not coding, you’ll probably find me exploring 
+                new tech, contributing to open-source projects, or fine-tuning my skills through challenges and side projects.
+            </p>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <div class="section">
+        <div class="exp">EXPERIENCE</div>
+        <div class="ab-con">
+            <h2>Academic Projects</h2>
+            <ul>
+                <li>Online Bookstore Website — Team Project (Semester 4)</li>
+                <li>Designed and developed a responsive frontend using HTML, CSS, and Bootstrap.</li>
+                <li>Implemented basic functionality using JavaScript and integrated a MySQL database.</li>
+                <li>Collaborated with 3 team members using GitHub for version control.</li>
+                <li>Student Management System (C++) — Individual Project (Semester 3)</li>
+                <li>Created a console-based application to manage student records with OOP concepts.</li>
+            </ul>
+
+            <h2>Volunteer Experience</h2>
+            <ul>
+                <li>Tech Club Member – University Programming Society (2023 – Present)</li>
+                <li>Organized coding competitions and workshops.</li>
+                <li>Helped juniors with basic programming queries and GitHub usage.</li>
+            </ul>
+        </div>
+    </div>
+     <div class="section">
+        <div class="exp">EXPERIENCE</div>
+        <div class="ab-con">
+            <h2>Academic Projects</h2>
+            <ul>
+                <li>Online Bookstore Website — Team Project (Semester 4)</li>
+                <li>Designed and developed a responsive frontend using HTML, CSS, and Bootstrap.</li>
+                <li>Implemented basic functionality using JavaScript and integrated a MySQL database.</li>
+                <li>Collaborated with 3 team members using GitHub for version control.</li>
+                <li>Student Management System (C++) — Individual Project (Semester 3)</li>
+                <li>Created a console-based application to manage student records with OOP concepts.</li>
+            </ul>
+
+            <h2>Volunteer Experience</h2>
+            <ul>
+                <li>Tech Club Member – University Programming Society (2023 – Present)</li>
+                <li>Organized coding competitions and workshops.</li>
+                <li>Helped juniors with basic programming queries and GitHub usage.</li>
+            </ul>
+        </div>
+    </div> <div class="section">
+        <div class="Top-Pro">TOP PROJECTS</div>
+        <div class="ab-con">
+            <h2>Projects using html and css</h2>
+            <ul>
+                <li>
+                    <a href="lex.html">
+                        Lexora.com
+
+                    </a>
+                </li>
+                <li>
+                    <a href="hk.html">Amazon.com</a>.
+                </li>
+           </ul>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
