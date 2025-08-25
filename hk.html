@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>explore amazon</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    border: border-box;
+    font-family: arial;
+}
+.navbar{
+    background-color: black;
+    color: white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url(https://hipfonts.com/wp-content/uploads/2022/11/amazon-logo-cover.png);
+    background-size: cover;
+    height: 50px;
+    width:  100px;
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border:2px solid white
+}
+#p1{
+    color: beige;
+    font-size: 0.5rem;
+    margin-left: 15px;
+}
+#p2{
+    font-size: 1rem ;
+     margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: gold;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px ;
+
+}
+.nav-search:hover{
+    border: 4px solid goldenrod;
+}
+.search{
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    background-color: gainsboro;
+
+}
+.in{
+    width:100%;
+    font-size: 1rem;
+    border: none;
+
+}
+.search-icon{
+    width: 50px;
+      background-color:goldenrod;
+      color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+}
+span{
+    font-size: 0.7rem;
+}
+.nav-list{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.nav-cart i{
+    font-size: 35px;
+}
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+
+}
+.panel{
+    background-color: #222f34;
+    height: 30px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.hero-section{
+     background-image: url(https://images-eu.ssl-images-amazon.com/images/G/31/INSLGW/af_pc_2x._CB792409181_.jpg);
+     background-size: cover;
+     height: 350px;
+}
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: gainsboro;
+}
+.box{
+    height: 380px;
+    width:22%;
+    border: 2px solid transparent;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    background-color: white;
+
+}
+.img{
+    height: 300px;
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.box-content{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.box-content p{
+    margin-top: 4px
+}
+.panel1{
+    height: 50px;
+    background-color:#222f34 ;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+
+}
+.panel2{
+    height: 500px;
+    background-color: #2A4759;
+    color: aliceblue;
+
+}
+.inner{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    display: block;
+    margin-top: 10px;
+}
+.panl3{
+    height: 100px;
+    background-color: #222f34 ;
+    border-top: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url(https://hipfonts.com/wp-content/uploads/2022/11/amazon-logo-cover.png);
+    background-size: cover;
+    height: 50px;
+    width:  100px;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+       <div class="navbar">
+           <div class="nav-logo border">
+               <div class="logo"></div>
+           </div>
+           <div class="nav-address border">
+                <p id="p1">deleiver to</p>
+                     <div class="add-icon">
+                          <i class="fa-solid fa-location-dot"></i>
+                             <p id="p2">india</p>
+                    </div>
+           </div>
+           <div class="nav-search">
+                <select class="search">
+                    <option> All</option>
+                </select>
+                <input placeholder="Search Amazon" class="in"> 
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="list-account border">
+                <p> <span>Hello sigh in</span></p>
+                <p class="nav-list">Accounts & list</p>
+            </div>
+                   <div class="list-account  border">
+                       <p> <span>returns</span></p>
+                        <p class="nav-list"> & orders</p>
+                 </div>
+                 <div class="nav-cart border">
+                    <div class="cart-symbol">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                         Cart
+                    </div>
+                </div>
+
+       </div>
+       <div class="panel">
+          <div class="menu border">
+            <i class="fa-solid fa-bars"></i>
+            All
+          </div>
+          <div class="care border">
+            <p>medical care</p>
+          </div>
+          <div class="border">
+            <p>Saks</p>
+          </div>
+          <div class="border">
+            <p>Amazon Basics</p>
+          </div>
+          <div class="border">
+            <p>best Sellers</p>
+          </div>
+          <div class="border">
+            <p>New Releases</p>
+          </div>
+          <div class="border">
+            <p>Grocries</p>
+          </div>
+          <div class="border">
+            <p>Todays Deals</p>
+          </div>
+        <div class="border">
+            <p>Registry</p>
+        </div>
+        <div class="border">
+            <p>Prime</p>
+          </div>
+        <div class="border">
+            <p>Customer Services</p>
+          </div >
+          <div class="border">
+            <p>Gift Cards</p>
+          </div>
+          <div class="border">
+            <p>Smart Home</p>
+          </div>
+          <div class="border">
+            <p>Music</p>
+          </div>
+
+       </div>
+    </header>
+    <div class="hero-section">
+
+    </div>
+    <div class="shop-section">
+        <div class="box1 box">
+           <div class="box-content">
+               <h2>Health Care</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/716ylHcFz3L._SL1500_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+        </div>
+          <div class="box2 box">
+            <div class="box-content">
+               <h2>water keepings</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/61jhetdArCL._AC_UF480,480_SR480,480_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+        </div>
+            <div class="box3 box">
+                <div class="box-content">
+               <h2>Furniture wears</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/71b8fh-dQ4L.__AC_SX300_SY300_QL70_FMwebp_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+            </div>
+              <div class="box4 box">
+                <div class="box-content">
+                   <h2>bags</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/51wX5vhTB4L.__AC_SX300_SY300_QL70_FMwebp_.jpg');">  </div>
+                   <p>See more</p>
+                </div>
+              </div>
+        <div class="box5 box">
+           <div class="box-content">
+               <h2>Mobile charging</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/51hxdNoEqHL._AC_UL480_FMwebp_QL65_.jpg');"> 
+                     </div>
+                <p>See more</p>
+             </div>
+        </div>
+        <div class="box6 box">
+           <div class="box-content">
+               <h2>Eatingss</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/71PVaTSfu0L._AC_UL480_FMwebp_QL65_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+        </div>
+        <div class="box7 box">
+           <div class="box-content">
+               <h2>dor bell</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/41TNy71EYwL._AC_UL480_FMwebp_QL65_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+        </div>
+        <div class="box8 box">
+           <div class="box-content">
+               <h2> Cloths</h2>
+                 <div class="img" style="background-image: url('https://m.media-amazon.com/images/I/71GXFyKUznL._AC_SX679_.jpg');">  </div>
+                <p>See more</p>
+             </div>
+        </div>
+        </div>
+        <footer>
+            <div class="panel1">
+                <p>
+                    <a>back to top</a>
+                </p>
+           </div>
+           <div class="panel2">
+            <div class="inner">
+                <ul>
+                    <h2>Get to Know Us</h2>
+                     <a> Careers</a>
+                     <a>Amazon News letter</a>
+                  <a>About Amazon </a>
+                 <a>Accessibility</a>
+                  <a>Sustainability</a>
+                  <a >Press Center</a>
+                  <a >Investor Relations</a>
+                   <a>Amazon Devices</a>
+                </ul>
+                <ul>
+                 <h2> Make Money with Us</h2>
+                  <a>Sell on Amazon</a>
+                  <a>Sell apps on Amazon</a>
+                 <a>Supply to Amazon</a>
+                   <a>rotect & Build Your Brand</a>
+                  <a>Become an Affiliate</a>
+                  <a>Become a Delivery Driver</a>
+                  <a>Start a Package Delivery Business</a>
+                  <a>Advertise Your Products</a>
+                  <a>Self-Publish with Us</a>
+                  <a> Become an Amazon Hub Partner</a>
+                   <a>See More Ways to Make Money</a>
+                </ul>
+                <ul>
+                 <h2>Amazon Payment Products</h2>
+                  <a>Amazon Visa</a>
+                  <a>Sell apps on Amazon</a>
+                 <a>Amazon Store Card</a>
+                   <a>Amazon Secured Card</a>
+                  <a>Amazon Business Card</a>
+                  <a>Shop with Points</a>
+                  <a>Credit Card Marketplace</a>
+                  <a>Reload Your Balance</a>
+                  <a>Gift Cards</a>
+                  <a>Amazon Currency Converter</a>
+                </ul>
+                <ul>
+                <h2>Let Us Help You</h2>
+                  <a>Your Account</a>
+                  <a>Your Orders</a>
+                 <a>Shipping Rates & Policies</a>
+                   <a>Amazon Prime</a>
+                  <a>Returns & Replacements</a>
+                  <a>Manage Your Content and Device</a>
+                  <a>Recalls and Product Safety Alerts</a>
+                  <a>Registry & Gift List</a>
+                  <a>Help</a>
+                </ul>
+            </div>
+           <div class="panl3">
+             <div class="logo"></div>
+
+        </div>                     
+        </footer>
+</body>
+</html>
